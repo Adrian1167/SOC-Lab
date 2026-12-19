@@ -1,0 +1,70 @@
+failed attempts
+user
+soruce ip
+
+system.auth.ssh.event: * and agent.name: Linux and system.auth.ssh.event: Failed
+
+event.code: 4625 and agent.name: WinServer2022
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+
+About the job
+Summary
+
+Job description
+
+A well-rounded Cloud Engineer with proven, real-world experience designing, implementing, and operating secure cloud-native systems. This role requires strong hands-on skills across infrastructure-as-code, cloud platforms, security tooling, and monitoring — with a specific focus on SIEM engineering for this requisition.
+
+Key Responsibilities
+
+Design, implement, and manage SIEM solutions to improve security posture, alerting, and compliance.
+Facilitate incident response through effective detection, triage, and alerting strategies.
+Collaborate across cross-functional teams and multiple workstreams, prioritizing work effectively.
+Working hours: Europe and North America Time Zone coverage
+
+Must-Have (Required)
+
+Several years of hands-on cloud engineering experience (architecting, deploying, managing cloud systems).
+Strong expertise in SIEM engineering:
+Public cloud environments (AWS, Azure, GCP) — architecture and configuration.
+Secure cloud systems design with defense-in-depth and cyber risk mitigation principles.
+Working across multiple facets of the technology stack and handling multiple workstreams.
+
+Technical Skillset
+
+Cloud & IAC / Platform
+
+IAC / Cloud-native tooling ---> Serverless, EKS, AKS, Terraform, Sentinel
+
+Cloud Databases ---> AWS RDS, Aurora; Azure Managed Instances, Azure SQL Database
+
+Public Clouds ---> AWS, Azure, GCP
+
+Security & Identity
+
+Identity & Authorization ---> Okta (IdP), SAML, SSO, Authentication/Authorization technologies
+
+Endpoint & Network Security ---> AV, IDS/IPS, XDR/EDR
+
+Security Monitoring ---> SIEM (design & tuning), log aggregation, alerting
+
+DevSecOps, Containers & CI/CD
+
+Containers & Orchestration ---> Docker, Rancher, Kubernetes
+
+CI/CD / Automation --> Jenkins, GitOps, Azure DevOps, Chef, Terraform
+
+Observability & Monitoring
+
+Monitoring & Logging ---> Prometheus, CheckMK, Nagios, Grafana, Splunk, DataDog
+
+Databases & Operating Systems
+
+RDBMS & NoSQL ---> MSSQL, PostgreSQL, MongoDB, Hadoop
+
+Operating Systems ---> Windows Server, Ubuntu Linux
+
+Networking & Scripting
+
+Networking Concepts --> VLANs, Subnets, Load Balancing, OSI Model, NFS, VPNs
+
+Scripting & CLIs ---> Python, Ruby, Bash, PowerShell, AWS CLI, Azure CLI / Azure PowerShell
